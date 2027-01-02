@@ -1,16 +1,49 @@
-<img src="banner_github.png" alt="GitHub Banner" width="100%" />
+<h1>Hi, I'm Adham Abdiyev</h1>
 
-# 👋 Hi! I'm Adham, a Full-Stack Developer  
-* 🧠 Building playful AI tools & websites <br>  
-* 👨🏼‍🎓 Aspiring CS + AI student <br>  
-* 👨🏼‍💻 Full-Stack Developer since 2020 <br>  
-* 🎯 Turning ideas into real-world projects  
+**Computer Science student at the American University of Technology (Tashkent) · Full-stack developer building AI-powered web and mobile products.**
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+- 🛠️ Building and running web platforms used by student organizations at my university
+- 🤖 Interested in applied AI, computer vision, and products people actually use
+- 🏓 Co-founder of the AUT Table Tennis Club (and I built its league app)
+- 📍 Tashkent, Uzbekistan
+
+---
+
+### ⭐ Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**CookAI**](https://github.com/adhamachilov/cook-ai) · [live](https://cook8i.netlify.app/) | Recipe discovery from the ingredients you already have, with favorites and nutrition info | React, TypeScript, Supabase, Tailwind, Framer Motion |
+| [**UniChat**](https://github.com/adhamachilov/unichat1) | University-only random chat with verified student emails, preference matching and real-time messaging | React, TypeScript, Supabase Realtime |
+| [**AUT Table Tennis League**](https://github.com/adhamachilov/aut-tt) | Round-robin league that runs entirely inside a Telegram Mini App: registration, fixtures, rankings | TypeScript, Telegram Mini Apps |
+| [**Plant-ID**](https://github.com/adhamachilov/plant-id-demo) | AI plant identification from a photo, plus care guides for watering, light and temperature | React, TypeScript, Tailwind |
+| [**Virtual Keyboard**](https://github.com/adhamachilov/Virtual-Keyboard) | Type in the air: webcam hand tracking turns finger gestures into real keystrokes | Python, OpenCV, cvzone |
+| [**Hand-Tracker Paint**](https://github.com/adhamachilov/Hand-Tracker) | Draw in the browser with hand gestures, with no install needed | JavaScript, HandTrack.js, TensorFlow.js |
+| [**Movie Recommender**](https://github.com/adhamachilov/Movie-Recommender) | Content-based recommendation system with posters from the TMDB API | Python, Streamlit, ML |
+
+### 🚀 Production work
+
+Live products I build and maintain. The source is private because it belongs to the organizations I work with.
+
+- **[AUT Coordinators](https://aut.coordinators.uz)**: official website for the university's student coordinators
+- **[AUT Volunteers](https://aut-volunteers.vercel.app)**: platform for the university's volunteering program
+- **Momo**: calorie-tracking mobile app for Android (Kotlin + Supabase)
+
+---
+
+### 🧰 Tech stack
+
+**Languages:** TypeScript · JavaScript · Python · Kotlin · Swift · PHP<br>
+**Frontend:** React · Next.js · Tailwind CSS · Framer Motion · Three.js<br>
+**Mobile:** Kotlin (Android) · Swift (iOS) · React Native / Expo<br>
+**Backend & data:** Node.js · Supabase (PostgreSQL, Auth, Realtime) · Telegram Bot API<br>
+**AI & computer vision:** OpenCV · TensorFlow.js · Streamlit<br>
+**Tools:** Git · Vercel · Netlify · Figma
+
+---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adhamachilov/adhamachilov/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adhamachilov/adhamachilov/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/adhamachilov/adhamachilov/output/github-snake.svg" />
 </picture>
