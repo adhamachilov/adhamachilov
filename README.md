@@ -15,7 +15,7 @@
 |---|---|---|
 | [**CookAI**](https://github.com/adhamachilov/cook-ai) · [live](https://cook8i.netlify.app/) | Recipe discovery from the ingredients you already have, with favorites and nutrition info | React, TypeScript, Supabase, Tailwind, Framer Motion |
 | [**UniChat**](https://github.com/adhamachilov/unichat1) | University-only random chat with verified student emails, preference matching and real-time messaging | React, TypeScript, Supabase Realtime |
-| [**AUT Table Tennis League**](https://github.com/adhamachilov/aut-tt) | Round-robin league that runs entirely inside a Telegram Mini App: registration, fixtures, rankings | TypeScript, Telegram Mini Apps |
+| [**AUT Table Tennis League**](https://github.com/adhamachilov/aut-tt) · [live](https://aut-tt.vercel.app) | Round-robin league that runs entirely inside a Telegram Mini App: registration, fixtures, rankings | TypeScript, Telegram Mini Apps |
 | [**Plant-ID**](https://github.com/adhamachilov/plant-id-demo) | AI plant identification from a photo, plus care guides for watering, light and temperature | React, TypeScript, Tailwind |
 | [**Virtual Keyboard**](https://github.com/adhamachilov/Virtual-Keyboard) | Type in the air: webcam hand tracking turns finger gestures into real keystrokes | Python, OpenCV, cvzone |
 | [**Hand-Tracker Paint**](https://github.com/adhamachilov/Hand-Tracker) | Draw in the browser with hand gestures, with no install needed | JavaScript, HandTrack.js, TensorFlow.js |
